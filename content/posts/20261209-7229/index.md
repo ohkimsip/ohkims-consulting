@@ -3,7 +3,7 @@ title: 주병국 변리사, 컴업 2026 로킷(LawKit) 부스 참여
 category: inside-ohkims
 date: 2026-12-09
 author: 주병국 변리사
-tags: 오킴스활동, 컴업2026, LawKit, 스타트업, 리걸테크, 지식재산
+tags: 컴업2026, LawKit, 스타트업, 리걸테크
 summary: 주병국 변리사가 12월 9일 코엑스에서 열린 COMEUP 2026 GLOBAL STARTUP FESTIVAL에서 오킴스 LawKit 부스에 참여했습니다.
 layout: photo
 event: COMEUP 2026 GLOBAL STARTUP FESTIVAL
@@ -12,7 +12,7 @@ place: 코엑스, 서울
 cover: photo1.jpg
 ---
 
-주병국 변리사가 12월 9일 서울 코엑스에서 열린 COMEUP 2026 GLOBAL STARTUP FESTIVAL에서 오킴스의 LawKit 부스에 참여했습니다. 국내외 스타트업과 투자자, 창업 지원 기관이 함께 모이는 창업 축제입니다. LawKit 부스는 K-STARTUP GLOBAL PAVILION 안 E135번 자리에 마련됐습니다.
+주병국 변리사가 12월 9일 서울 코엑스에서 열린 COMEUP 2026 GLOBAL STARTUP FESTIVAL에서 오킴스의 LawKit 부스에 참여했습니다. 컴업은 국내외 스타트업과 투자자, 창업 지원 기관이 함께 모이는 창업 축제입니다. LawKit 부스는 K-STARTUP GLOBAL PAVILION 안 E135번 자리에 마련됐습니다.
 
 부스에서는 「AI-powered 디지털 로펌」을 내건 로킷(LawKit)을 소개했습니다. 안내판에는 법률 지식 DB 구축, LawKit RAG, 사람이 직접 검토하는 Human-in-the-Loop 같은 기술 요소가 정리돼 있었습니다.
 
